@@ -1,5 +1,4 @@
-# NLP
-A basic spam SMS classification system 
+# A spam SMS classifier
 
 ## 1)Data preprocessing
     Exploratory Data Analysis,
